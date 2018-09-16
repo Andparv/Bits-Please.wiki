@@ -12,7 +12,7 @@ HTML, JavaScript, CSS, Java
 3. -- Brigitta
 
 2. etapp:
-Rakenduse ülesseadmine testkeskkonda
+Rakenduse ülesseadmine testkeskkonda -- koos kokkusaamisel
 
 3. etapp / Lihtsad võtted:
 
@@ -48,3 +48,4 @@ Rakenduse ülesseadmine testkeskkonda
 
 7. etapp:
 
+Etapi kirjeldus puudub.
