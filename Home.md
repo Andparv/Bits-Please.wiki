@@ -1,1 +1,1 @@
-Welcome to the Bits-Please wiki!
+Koduleht: https://bits-please-vl.herokuapp.com/
