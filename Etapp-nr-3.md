@@ -1,2 +1,8 @@
 Olemas andmebaas, ühendatud, ainult ei avane kodulehelt
 Otsinguava (interaktiivsus)
+
+Mida Alfred tegi? 😄 
+1. Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Vajutades Search linki avaneb otsinguriba
+2. Leheosade hilisem laadimine - kasutades lazy loading võtet laevad pildid hiljem ennast lehele.
+3. interaktiivne ehk rakendusesisene abiinfo - "Log in" linki vajutades ilmub popup aken sisselogimiseks.
+4. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) - "Map" linki vajutades viiakse kasutaja uuele lehele, kus saab näha google mapsi
