@@ -4,3 +4,4 @@
 4. XML-põhiste keelte kooskasutus [Issue](https://github.com/Andparv/Bits-Please/issues/13)
 5. AJAX kasutamine [Issue](https://github.com/Andparv/Bits-Please/issues/1)
 6. Külastajate statistika kogumine (google analytics) [Issue](https://github.com/Andparv/Bits-Please/issues/28)
+7. Andmebaasi andmete esitamine [issue](https://github.com/Andparv/Bits-Please/issues/7)
