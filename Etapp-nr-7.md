@@ -1,2 +1,3 @@
 Tulemas...
-1. Jõudlustestid [issue](https://github.com/Andparv/Bits-Please/issues/32)
+1. Jõudlustestid [Issue](https://github.com/Andparv/Bits-Please/issues/32)
+2. Päringute arvu ja mahu piiramine [Issue](https://github.com/Andparv/Bits-Please/issues/30) [Link](https://github.com/Andparv/Bits-Please/wiki/Veebirakenduste-Optimeerimine)
